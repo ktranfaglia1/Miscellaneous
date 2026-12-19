@@ -18,3 +18,7 @@ python Google_Doc_Decrypter.py
 To decode a different document, pass its published URL to `decrypt_google_doc()`.
 
 **[Kyle Tranfaglia](https://github.com/ktranfaglia1)**
+
+## License
+
+[MIT](LICENSE)
